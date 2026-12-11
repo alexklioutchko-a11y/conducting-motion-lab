@@ -1,2 +1,2 @@
-# conducting-motion-lab
-Conducting technique and motion analysis
+# Conducting Motion Lab 5.1
+Static GitHub Pages application. Upload index.html and .nojekyll to the root of a public repository. Settings → Pages → Deploy from a branch → main → / (root) → Save. Open the URL shown in Pages. No build required. Do not upload videos or JSON reports. MediaPipe library and models are fetched from external CDN/Google Storage; first run needs internet. Browser runtime not verified. Start with M01, 15 FPS, hands off, 20 seconds. If model loading times out, reload the page. Exercise and motion diagnostics are experimental.
